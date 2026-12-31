@@ -1,0 +1,686 @@
+{
+  "store": {
+    "name": "ゲームプラザ・ミッキー",
+    "address": "広島市南区的場町1-7-2 B1F",
+    "era": "1987-02 (with confirmed 1987-88 rotation records)",
+    "unit": "mm",
+    "ceiling_height_mm": 2500
+  },
+  "room_polygon_mm": [
+    [
+      0,
+      0
+    ],
+    [
+      11500,
+      0
+    ],
+    [
+      11500,
+      3200
+    ],
+    [
+      18500,
+      3200
+    ],
+    [
+      18500,
+      5200
+    ],
+    [
+      0,
+      5200
+    ]
+  ],
+  "architecture_mm": {
+    "booth": {
+      "x": 9850,
+      "y": 0,
+      "w": 1650,
+      "d": 1800,
+      "glass_face": "west_only",
+      "door_face": "south_hinged_wood"
+    },
+    "pillar": {
+      "x": 5600,
+      "y": 2250,
+      "w": 350,
+      "d": 350,
+      "notice_face": "east_only"
+    },
+    "landing": {
+      "x": 14300,
+      "y": 4300,
+      "w": 1500,
+      "d": 900
+    },
+    "sliding_door": {
+      "x1": 14500,
+      "y1": 4300,
+      "x2": 15500,
+      "y2": 4300,
+      "material": "wood"
+    },
+    "stairs": {
+      "x": 15800,
+      "y": 4300,
+      "w": 2700,
+      "d": 900,
+      "style": "narrow_stark_basement",
+      "under_stairs": "toilet"
+    },
+    "back_wall_poster": {
+      "x": 0,
+      "y_center": 2600,
+      "w_mm": 640,
+      "style": "black_frame_vertical_portrait"
+    },
+    "back_wall_ac": {
+      "x": 0,
+      "y_center": 2650,
+      "w_mm": 1550,
+      "mount": "upper_wall_above_poster"
+    },
+    "upper_wall_bunting": {
+      "era": "1984-1987",
+      "exclude_post_1991_flags": true
+    }
+  },
+  "units": [
+    {
+      "num": 1,
+      "title": "熱血硬派くにおくん",
+      "rom": "kuniokun",
+      "core": "fbneo",
+      "cp": "1P_3BTN",
+      "h_mm": 630,
+      "inst": [
+        "01_kuniokun.jpg"
+      ],
+      "rotation": [
+        "熱血高校ドッジボール部",
+        "ドラゴンスピリット"
+      ],
+      "id": "unit-1",
+      "x_mm": 430,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 2,
+      "title": "ワンダーボーイ",
+      "rom": "wboy",
+      "core": "fbneo",
+      "cp": "1P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "02_wboy_jp.png"
+      ],
+      "rotation": [
+        "XXミッション",
+        "ビジランテ"
+      ],
+      "id": "unit-2",
+      "x_mm": 1290,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 3,
+      "title": "ダブルドラゴン",
+      "rom": "ddragon",
+      "core": "fbneo",
+      "cp": "2P_3BTN",
+      "h_mm": 630,
+      "inst": [
+        "03_ddragon_strip.jpg",
+        "03_ddragon_pop.jpg"
+      ],
+      "rotation": [
+        "闘いの挽歌"
+      ],
+      "id": "unit-3",
+      "x_mm": 2150,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 4,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-4",
+      "x_mm": 3010,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 5,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-5",
+      "x_mm": 3870,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 6,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-6",
+      "x_mm": 4730,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 7,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-7",
+      "x_mm": 5590,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 8,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-8",
+      "x_mm": 6450,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 9,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-9",
+      "x_mm": 7310,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 10,
+      "title": "麻雀系（候補）",
+      "rom": null,
+      "core": null,
+      "cp": "MAHJONG",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-10",
+      "x_mm": 8170,
+      "y_mm": 280,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 0
+    },
+    {
+      "num": 11,
+      "title": "奇々怪界",
+      "rom": "kikikai",
+      "core": "fbneo",
+      "cp": "DUAL_1P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "11_kikikai.jpg"
+      ],
+      "rotation": [
+        "妖怪道中記"
+      ],
+      "id": "unit-11",
+      "x_mm": 1050,
+      "y_mm": 2600,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 90
+    },
+    {
+      "num": 12,
+      "title": "テーカンワールドカップ",
+      "rom": "tehkanwc",
+      "core": "mame2003_plus",
+      "cp": "DUAL_TRACKBALL_1BTN",
+      "h_mm": 630,
+      "inst": [
+        "12_tehkanwc.jpg"
+      ],
+      "rotation": [
+        "レインボーアイランド",
+        "忍者くん阿修羅の章",
+        "アテナ",
+        "妖獣伝",
+        "アレスの翼",
+        "火激"
+      ],
+      "id": "unit-12",
+      "x_mm": 2850,
+      "y_mm": 2600,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 90
+    },
+    {
+      "num": 13,
+      "title": "グラディウスⅡ",
+      "rom": "gradius2",
+      "core": "fbneo",
+      "cp": "DUAL_1P_3BTN",
+      "h_mm": 630,
+      "inst": [
+        "13_gradius2.jpg"
+      ],
+      "rotation": [
+        "スラップファイト",
+        "怪傑やんちゃ丸",
+        "アルカノイド",
+        "アルカノイド リベンジ・オブ・DOH",
+        "ダンクショット",
+        "メジャーリーグ",
+        "迷宮島"
+      ],
+      "id": "unit-13",
+      "x_mm": 4650,
+      "y_mm": 2600,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 90
+    },
+    {
+      "num": 14,
+      "title": "沙羅曼蛇",
+      "rom": "salamand",
+      "core": "fbneo",
+      "cp": "SILVER_2P_2BTN",
+      "h_mm": 640,
+      "inst": [
+        "14_salamand_jp_1.png",
+        "14_salamand_jp_2.png"
+      ],
+      "rotation": [
+        "ストリートファイター",
+        "ライフフォース"
+      ],
+      "id": "unit-14",
+      "x_mm": 6270,
+      "y_mm": 2600,
+      "w_mm": 900,
+      "d_mm": 600,
+      "angle_deg": 270
+    },
+    {
+      "num": 15,
+      "title": "任天堂VS.システム（赤テント・DQⅡ）",
+      "rom": null,
+      "core": "fceumm",
+      "cp": "VS_REDTENT_DUAL",
+      "h_mm": 965,
+      "inst": [
+        "15_redtent.jpg"
+      ],
+      "rotation": [],
+      "props": [
+        "ashtray"
+      ],
+      "id": "unit-15",
+      "x_mm": 8250,
+      "y_mm": 2600,
+      "w_mm": 686,
+      "d_mm": 1040,
+      "angle_deg": 270
+    },
+    {
+      "num": 16,
+      "title": "アルゴスの戦士",
+      "rom": "rygar",
+      "core": "fbneo",
+      "cp": "DUAL_1P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "16_rygar.jpg"
+      ],
+      "rotation": [
+        "源平討魔伝"
+      ],
+      "id": "unit-16",
+      "x_mm": 430,
+      "y_mm": 4480,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 17,
+      "title": "魂斗羅",
+      "rom": "contra",
+      "core": "fbneo",
+      "cp": "DUAL_1P_2BTN",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [
+        "カルノフ",
+        "獣王伝（獣王記か）"
+      ],
+      "id": "unit-17",
+      "x_mm": 1660,
+      "y_mm": 4480,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 18,
+      "title": "ファンタジーゾーン",
+      "rom": "fantzone",
+      "core": "fbneo",
+      "cp": "DUAL_1P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "17_fantzone.jpg"
+      ],
+      "rotation": [
+        "飛翔鮫"
+      ],
+      "id": "unit-18",
+      "x_mm": 2520,
+      "y_mm": 4480,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 19,
+      "title": "エイリアンシンドローム",
+      "rom": "aliensyn",
+      "core": "fbneo",
+      "cp": "2P_1BTN",
+      "h_mm": 630,
+      "inst": [
+        "19_aliensyn_l.jpg",
+        "19_aliensyn_r.jpg"
+      ],
+      "rotation": [],
+      "id": "unit-19",
+      "x_mm": 3850,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 20,
+      "title": "SDI",
+      "rom": "sdi",
+      "core": "mame2003_plus",
+      "cp": "SDI_LEVER_TRACKBALL",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [
+        "ラビオレプス"
+      ],
+      "id": "unit-20",
+      "x_mm": 4715,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 21,
+      "title": "ダーウィン4078",
+      "rom": "darwin",
+      "core": "fbneo",
+      "cp": "1P_2BTN",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-21",
+      "x_mm": 5580,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 22,
+      "title": "カルテット",
+      "rom": "quartet2",
+      "core": "fbneo",
+      "cp": "2P_2BTN",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-22",
+      "x_mm": 6445,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 23,
+      "title": "1943 ミッドウェイ海戦",
+      "rom": "1943",
+      "core": "fbneo",
+      "cp": "2P_2BTN",
+      "h_mm": 630,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-23",
+      "x_mm": 7310,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 24,
+      "title": "バブルボブル",
+      "rom": "bublbobl",
+      "core": "fbneo",
+      "cp": "2P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "24_bb_left.jpg",
+        "24_bb_right.jpg"
+      ],
+      "rotation": [],
+      "id": "unit-24",
+      "x_mm": 8175,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 25,
+      "title": "怒号層圏",
+      "rom": "victroad",
+      "core": "fbneo",
+      "cp": "LOOP_2P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "25_dogosoke.jpg"
+      ],
+      "rotation": [],
+      "id": "unit-25",
+      "x_mm": 9040,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 26,
+      "title": "ガルディア",
+      "rom": "gardia",
+      "core": "fbneo",
+      "cp": "1P_2BTN",
+      "h_mm": 630,
+      "inst": [
+        "26_gardia_real.jpg"
+      ],
+      "rotation": [],
+      "id": "unit-26",
+      "x_mm": 9905,
+      "y_mm": 4910,
+      "w_mm": 860,
+      "d_mm": 560,
+      "angle_deg": 180
+    },
+    {
+      "num": 27,
+      "title": "アウトラン（ミニアップライト）",
+      "rom": "outrun",
+      "core": "fbneo",
+      "cp": "UPRIGHT_WHEEL",
+      "h_mm": 1650,
+      "inst": [
+        "27_outrun_map.png",
+        "27_outrun_marquee.jpg"
+      ],
+      "rotation": [],
+      "id": "unit-27",
+      "x_mm": 10850,
+      "y_mm": 4785,
+      "w_mm": 550,
+      "d_mm": 830,
+      "angle_deg": 180
+    },
+    {
+      "num": 28,
+      "title": "ポールポジションⅡ（着座型）",
+      "rom": "polepos2",
+      "core": "mame2003_plus",
+      "cp": "COCKPIT_WHEEL",
+      "h_mm": 1415,
+      "inst": [
+        "28_polepos2.jpg"
+      ],
+      "rotation": [],
+      "id": "unit-28",
+      "x_mm": 12400,
+      "y_mm": 4830,
+      "w_mm": 640,
+      "d_mm": 1640,
+      "angle_deg": 270
+    },
+    {
+      "num": "EX",
+      "title": "両替機（グローリー ER-40）",
+      "rom": null,
+      "core": null,
+      "cp": null,
+      "h_mm": 1500,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-EX",
+      "x_mm": 11310,
+      "y_mm": 2150,
+      "w_mm": 380,
+      "d_mm": 350,
+      "angle_deg": 90
+    },
+    {
+      "num": "TR",
+      "title": "ゴミ箱",
+      "rom": null,
+      "core": null,
+      "cp": null,
+      "h_mm": 700,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-TR",
+      "x_mm": 11320,
+      "y_mm": 2720,
+      "w_mm": 350,
+      "d_mm": 320,
+      "angle_deg": 90
+    },
+    {
+      "num": "UC",
+      "title": "UCC 4本スリム自販機",
+      "rom": null,
+      "core": null,
+      "cp": null,
+      "h_mm": 1750,
+      "inst": [],
+      "rotation": [],
+      "drinks": [
+        "UCC缶コーヒー(1984-87)",
+        "オレンジ",
+        "ラムネ",
+        "ミルクセーキ"
+      ],
+      "id": "unit-UC",
+      "x_mm": 13925,
+      "y_mm": 4920,
+      "w_mm": 460,
+      "d_mm": 480,
+      "angle_deg": 180
+    },
+    {
+      "num": "CN",
+      "title": "ポリバケツ（空き缶入れ）",
+      "rom": null,
+      "core": null,
+      "cp": null,
+      "h_mm": 222,
+      "inst": [],
+      "rotation": [],
+      "id": "unit-CN",
+      "x_mm": 13470,
+      "y_mm": 4990,
+      "w_mm": 335,
+      "d_mm": 335,
+      "angle_deg": 180
+    }
+  ]
+}
